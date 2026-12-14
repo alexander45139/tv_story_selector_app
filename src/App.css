@@ -69,6 +69,7 @@ button:disabled {
   display: flex;
   justify-self: anchor-center;
   flex-direction: column;
+  z-index: 999;
 }
 
 .close-btn {
